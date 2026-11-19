@@ -28,9 +28,9 @@ The weather at this year’s event was very warm. Infrastructure failures likely
 # ETL 
 ## Arcitecture 
 The full arcitecture of the pipline would be as seen here: 
-![](Documentation/Assets/ETL_Arcitecture.jpeg)
+![](https://github.com/GraemeCaiger/EMF_Camp_DataEng/blob/main/Documentation/Assets/ETL_Arcitecture.jpeg)
 However due to long compute times and the high likelyhood of the disaperance of the endpoint the notebooks mostly run from the generated files.<br> This simplifes then to : 
-![](Documentation/Assets/ArcitectureETL.png)
+![](https://github.com/GraemeCaiger/EMF_Camp_DataEng/blob/main/Documentation/Assets/ArcitectureETL.png)
 
 ## Data Model
 [Insert Entity relationship diagram here.] 
